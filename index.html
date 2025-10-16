@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>My Cooking Portfolio</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container">
+                <h1 class="logo">Mauri's Kitchen</h1>
+                <nav class="main-nav">
+                    <a href="#about">About</a>
+                    <a href="#recipes">Recipes</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="container">
+                    <h2>Simple food. Bold flavours.</h2>
+                    <p>Welcome to my cooking portfolio — recipes, photos, and the story behind each dish.</p>
+                    <a class="btn" href="#recipes">See recipes</a>
+                </div>
+            </section>
+
+            <section id="about" class="about container">
+                <h3>About me</h3>
+                <p>
+                    I'm a home cook passionate about seasonal ingredients and easy-to-follow recipes. I love
+                    sharing tips that make cooking approachable and fun.
+                </p>
+            </section>
+
+            <section id="recipes" class="recipes container">
+                <h3>Featured recipes</h3>
+                <div class="grid">
+                    <article class="card" data-recipe-id="1">
+                        <img src="https://via.placeholder.com/400x250?text=Shakshuka" alt="Shakshuka" />
+                        <h4>Shakshuka</h4>
+                        <p>Spiced tomato-poached eggs with crusty bread.</p>
+                        <button class="btn small open-recipe">View recipe</button>
+                    </article>
+
+                    <article class="card" data-recipe-id="2">
+                        <img src="https://via.placeholder.com/400x250?text=Roast+Chicken" alt="Roast Chicken" />
+                        <h4>Herb Roast Chicken</h4>
+                        <p>Juicy whole roast chicken with herb butter and crispy skin.</p>
+                        <button class="btn small open-recipe">View recipe</button>
+                    </article>
+
+                    <article class="card" data-recipe-id="3">
+                        <img src="https://via.placeholder.com/400x250?text=Chocolate+Cake" alt="Chocolate Cake" />
+                        <h4>Chocolate Olive Oil Cake</h4>
+                        <p>Moist cake with olive oil and a hint of espresso.</p>
+                        <button class="btn small open-recipe">View recipe</button>
+                    </article>
+                </div>
+            </section>
+
+            <section id="gallery" class="gallery container">
+                <h3>Gallery</h3>
+                <div class="gallery-grid">
+                    <img src="https://via.placeholder.com/300x200?text=Dish+1" alt="dish 1" />
+                    <img src="https://via.placeholder.com/300x200?text=Dish+2" alt="dish 2" />
+                    <img src="https://via.placeholder.com/300x200?text=Dish+3" alt="dish 3" />
+                </div>
+            </section>
+
+            <section id="contact" class="contact container">
+                <h3>Contact</h3>
+                <p>Want the recipe or a collab? Send a message.</p>
+                <form id="contactForm">
+                    <label>
+                        Name
+                        <input type="text" name="name" required />
+                    </label>
+                    <label>
+                        Email
+                        <input type="email" name="email" required />
+                    </label>
+                    <label>
+                        Message
+                        <textarea name="message" rows="4" required></textarea>
+                    </label>
+                    <button class="btn" type="submit">Send</button>
+                </form>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <small>&copy; 2025 Mauri's Kitchen</small>
+            </div>
+        </footer>
+
+        <!-- Recipe modal -->
+        <div id="recipeModal" class="modal" aria-hidden="true">
+            <div class="modal-content">
+                <button class="modal-close" aria-label="Close">✕</button>
+                <div id="modalBody"></div>
+            </div>
+        </div>
+
+        <script src="script.js" defer></script>
+    </body>
+</html>
